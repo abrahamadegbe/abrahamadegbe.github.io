@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abraham Adegbe | Finance and product building</title>
+  <meta name="description" content="Abraham Adegbe works in technology finance and builds software: Naijafolio, Verse Finder, a job assistant and a meeting assistant. Also Power BI dashboards and Excel models.">
+  <meta name="theme-color" content="#0d3b2c">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Abraham Adegbe">
+  <meta property="og:description" content="I work in finance, and I build software that does the tedious part.">
+  <meta property="og:url" content="https://adegbe9.github.io/">
+  <meta property="og:image" content="https://adegbe9.github.io/images/naijafolio.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23123d2c'/%3E%3Cpath d='M8 11h16M8 20h16M8 24h16' stroke='%23dcebdc' stroke-width='2.4'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&family=Young+Serif&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="name" href="#main">Abraham Adegbe</a>
+    <nav aria-label="Main">
+      <a href="#products">Products</a>
+      <a href="#workbook">Dashboards</a>
+      <a href="#background">Background</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1>I work in finance, and I build software that does the tedious part.</h1>
+        <div class="hello"><img src="images/abraham-small.jpg" width="240" height="240" alt=""><p class="lede">I’m Abraham Adegbe, Technology Financial Analyst / Administrator at Computershare in Bristol. In my own time I turn everyday problems into working products, from reading a stockbroker’s statement to finding a Bible verse mid-sermon.</p></div>
+        <p class="actions"><a class="button gold" href="#products">See the products</a><a class="link" href="mailto:adegbe.toluwani@gmail.com">Email me</a></p>
+      </div>
+      <div class="stage">
+        <div class="phone"><img src="images/naijafolio-phone.jpg" width="500" height="1000" alt="Naijafolio on a phone, showing an example portfolio as coloured blocks"></div>
+        <form class="receipt" id="pad" aria-labelledby="pad-title">
+          <h2 id="pad-title">If you sold these shares, what would you keep?</h2>
+          <div class="row"><label for="units">Units</label><input id="units" inputmode="decimal" value="1,000" autocomplete="off"></div>
+          <div class="row"><label for="price">Price a share, ₦</label><input id="price" inputmode="decimal" value="50.00" autocomplete="off"></div>
+          <div class="row"><label for="commission">Commission, %</label><input id="commission" inputmode="decimal" value="1.00" autocomplete="off"></div>
+          <div class="row"><span>Value</span><output id="value" for="units price">50,000.00</output></div>
+          <div class="row less"><span>Selling charges</span><output id="charges" for="units price commission">(900.00)</output></div>
+          <div class="row total"><span>You keep, ₦</span><output id="keep" for="units price commission">49,100.00</output></div>
+          <p id="pad-note" class="pad-note" aria-live="polite">Try your own figures. Charges include exchange fees, stamp duty and VAT. An example from Naijafolio, not financial advice.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="scene" aria-hidden="true">
+    <div class="scene-pin">
+      <div class="scene-words"><p class="before">It starts as scattered figures.</p><p class="after">It ends as a clear picture.</p></div>
+      <div class="figures"></div>
+    </div>
+  </section>
+
+  <section id="products" class="products" aria-labelledby="products-title">
+    <div class="wrap intro">
+      <h2 id="products-title">Four products, all started in December 2026</h2>
+      <p>I bring the ideas, make the product decisions and try each one on real problems. Claude, an AI model, writes the code under my direction.</p>
+    </div>
+
+    <div class="panels">
+      <article class="panel naija">
+        <div class="copy">
+          <h3>Naijafolio</h3>
+          <p class="what">Shows people with Nigerian shares what they own, what it has earned and what they would keep after selling.</p>
+          <ul>
+            <li>Reads the statement a broker already sends: PDF, photo, spreadsheet or Word file.</li>
+            <li>Checks that units times price equals the value, and points out anything that doesn’t.</li>
+            <li>Links dividends to the company’s own stock exchange filing.</li>
+          </ul>
+          <p class="decision"><strong>A decision I made:</strong> it began as an Android app. I put a website first, so I could test it on my own iPhone.</p>
+          <p class="actions"><a class="button plum" href="https://naijafolio.com">Open naijafolio.com</a><span>Free, and live since 23 December</span></p>
+        </div>
+        <div class="window"><img src="images/naijafolio.jpg" width="1400" height="768" alt="Naijafolio home page, with an example portfolio drawn as blocks sized by value"></div>
+      </article>
+
+      <article class="panel verse">
+        <div class="copy">
+          <h3>Verse Finder</h3>
+          <div>
+            <p class="what">Listens to the preacher, finds the Bible verse and puts it on the church projector.</p>
+            <p>Unless they switch on automatic mode, nothing is shown until the person at the laptop approves it. It works without the internet, and the sound is never saved.</p>
+            <p class="status"><strong>Passed Microsoft Store review.</strong> In private release while Bible text permission is confirmed.</p>
+          </div>
+        </div>
+        <div class="church">
+          <p class="heard"><span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="said">“Open your Bibles to Psalm 23, verse 1.”</span></p>
+          <figure class="projector"><img src="images/verse-projector.jpg" width="1400" height="788" loading="lazy" alt="Projector screen showing Psalm 23:1 in large white text"><figcaption>On the projector</figcaption></figure>
+          <figure class="laptop"><img src="images/verse-operator.jpg" width="1400" height="788" loading="lazy" alt="Verse Finder on the laptop, listing three verses it heard, each with a Show button"><figcaption>On the laptop</figcaption></figure>
+        </div>
+      </article>
+
+      <article class="panel job">
+        <h3>Job assistant</h3>
+        <p class="what">Helps my family find and apply for jobs in the UK, US, Canada and Nigeria.</p>
+        <table>
+          <thead><tr><th scope="col">The app</th><th scope="col">The person</th></tr></thead>
+          <tbody>
+            <tr><td>Checks job boards every two hours</td><td>Sets up a profile once</td></tr>
+            <tr><td>Scores each job and picks the day’s best</td><td>Answers anything new, once</td></tr>
+            <tr><td>Checks official visa sponsor lists</td><td>Reads what was written</td></tr>
+            <tr><td>Tailors the CV and fills in the form</td><td>Always presses Submit</td></tr>
+          </tbody>
+        </table>
+        <p class="status"><strong>Working,</strong> for family use only. If an advert asks people not to use AI, it leaves the writing to them.</p>
+      </article>
+
+      <article class="panel meeting">
+        <h3>Meeting assistant</h3>
+        <p class="what">Transcribes a live meeting and suggests an answer, from my own notes, when I’m asked a question.</p>
+        <figure class="chart">
+          <figcaption>Words misheard in my first test</figcaption>
+          <dl>
+            <div><dt>Nigerian speakers, smaller model</dt><dd><span class="bar ng" style="--v:19"></span>19%</dd></div>
+            <div><dt>Nigerian speakers, larger model</dt><dd><span class="bar ng" style="--v:15"></span>15%</dd></div>
+            <div><dt>UK speakers, smaller model</dt><dd><span class="bar" style="--v:9"></span>9%</dd></div>
+            <div><dt>UK speakers, larger model</dt><dd><span class="bar" style="--v:7"></span>7%</dd></div>
+          </dl>
+          <p>48 short, clear clips. The gap is why the app takes a list of names and terms to listen for.</p>
+        </figure>
+        <p class="status"><strong>In development.</strong> Some rival tools sell an “undetectable” mode. I ruled that out: people should know when it’s in use.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="workbook" class="workbook" aria-labelledby="workbook-title">
+    <div class="wrap">
+      <div class="intro">
+        <h2 id="workbook-title">Dashboards and financial models</h2>
+        <p>Portfolio projects in Power BI and Excel. Pick one to see it larger, then open the original files on Google Drive.</p>
+      </div>
+      <div class="book" id="book">
+        <div class="sheets">
+          <section id="s-techtronix" class="sheet"><img src="images/techtronix.jpg" alt="Techtronix dashboard showing sales, profit, production cost and regional revenue" loading="lazy"><div><h3>Techtronix performance</h3><p>Sales, profit, production costs and stock trends for 2023, by product and region.</p><p class="tool">Power BI</p><a class="link" href="https://drive.google.com/drive/folders/1lZF3hi8OY6_vNl1xUWoJH1iF3NKeca1i">Open the Techtronix files</a></div></section>
+          <section id="s-hospital" class="sheet"><img src="images/hospital.jpg" alt="St Crowder Hospital dashboard showing revenue, expenses, margin and specialties" loading="lazy"><div><h3>St Crowder Hospital</h3><p>Revenue, expenses and profit margin by medical specialty and procedure.</p><p class="tool">Power BI</p><a class="link" href="https://drive.google.com/drive/folders/1mP-1NX7sscGszmBSMmW4Lv8dzef8JLX6">Open the hospital files</a></div></section>
+          <section id="s-legacy" class="sheet"><img src="images/legacy.jpg" alt="Legacy Lands Real Estate dashboard showing sales by agent, property type, month and city" loading="lazy"><div><h3>Legacy Lands Real Estate</h3><p>Property sales by agent, property type, month and city.</p><p class="tool">Power BI</p></div></section>
+          <section id="s-hr" class="sheet"><img src="images/hr.jpg" alt="HR dashboard showing headcount, satisfaction, salary and productivity by department" loading="lazy"><div><h3>HR analysis</h3><p>Headcount, satisfaction, pay and productivity by department.</p><p class="tool">Power BI</p><a class="link" href="https://drive.google.com/drive/folders/1bsWVkZ65JS-BEkRSDmWc_P0SNZ7_Gp-3">Open the HR files</a></div></section>
+          <section id="s-son" class="sheet"><img src="images/son.jpg" alt="Son of the Son five-year model dashboard with revenue, costs and cash flow charts" loading="lazy"><div><h3>Son of the Son</h3><p>Five-year financial model for a clothing brand, tested under different scenarios.</p><p class="tool">Excel</p><a class="link" href="https://drive.google.com/drive/folders/1AUpixIdTi8cz3AWKF0-IwBDxZZVE2Yk3">Open the Son of the Son files</a></div></section>
+          <section id="s-sip" class="sheet"><img src="images/sip.jpg" alt="Cover of the Sip and Savor five-year financial model" loading="lazy"><div><h3>Sip and Savor</h3><p>Five-year model for a drinks producer: income statement, balance sheet, cash flow and valuation.</p><p class="tool">Excel</p><a class="link" href="https://drive.google.com/drive/folders/1wkSjxOOw8VMijWfikgL0UAEflJGGAYx5">Open the Sip and Savor files</a></div></section>
+          <section id="s-microsoft" class="sheet"><img src="images/microsoft.jpg" alt="Cover of the five-year model for Microsoft" loading="lazy"><div><h3>Microsoft, 2024 to 2029</h3><p>Three linked financial statements and a discounted cash flow valuation. My own exercise, not work for Microsoft.</p><p class="tool">Excel</p><a class="link" href="https://drive.google.com/drive/folders/1E02eyn9xEq1HyKj9Avtc_8zku7eHdKvG">Open the Microsoft model</a></div></section>
+          <section id="s-tecos" class="sheet"><img src="images/tecos.jpg" alt="Cover of the Tecos workforce and sales presentation" loading="lazy"><div><h3>Tecos Group</h3><p>Return on investment, cost-benefit analysis and projections for a retailer’s workforce and sales plan.</p><p class="tool">Excel</p><a class="link" href="https://drive.google.com/drive/folders/1N44X-o32-IdJhNNVNlkLAOPwBM3t-Idk">Open the Tecos files</a></div></section>
+          <section id="s-bee" class="sheet"><img src="images/bee.jpg" alt="Bee and Bee Supermarket dashboard showing income by month, city and product" loading="lazy"><div><h3>Bee and Bee Supermarket</h3><p>Income, costs and customers by month, city and product category.</p><p class="tool">Excel</p><a class="link" href="https://drive.google.com/drive/folders/168tg7IAG9czwIx9f7npzLGxuGObhJXhk">Open the supermarket files</a></div></section>
+          <section id="s-sales" class="sheet"><img src="images/sales.jpg" alt="Sales dashboard showing profit by state, sales person and customer age group" loading="lazy"><div><h3>10Alytics sales</h3><p>Sales and profit by month, state, sales person and customer group.</p><p class="tool">Excel</p><a class="link" href="https://drive.google.com/drive/folders/1gB7MtGlPuMr81hpciohJaRdKehOy-33u">Open the sales files</a></div></section>
+          <section id="s-bigtech" class="sheet"><img src="images/bigtech.jpg" alt="Cover of the BigTech Company financial overview" loading="lazy"><div><h3>BigTech Company</h3><p>Financial performance review using charts and key ratios.</p><p class="tool">Excel</p><a class="link" href="https://drive.google.com/drive/folders/127TGX2Hcai970dIUvTUP_Hh0JGCZcCOc">Open the BigTech files</a></div></section>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="background" class="background" aria-labelledby="background-title">
+    <div class="wrap">
+      <h2 id="background-title">Background</h2>
+      <div class="cols">
+        <div>
+          <h3>Work</h3>
+          <ul class="jobs">
+            <li><span class="when">October 2025 to now</span><strong>Technology Financial Analyst / Administrator, Computershare</strong><p>Technology budgets, forecasts, variance analysis and cost allocation. I automated the global operating budget’s route from Excel into Power BI.</p></li>
+            <li><span class="when">July 2024 to October 2025</span><strong>Financial Analyst, 10Alytics</strong><p>Reports, forecasts and models, using SQL, Power BI and Excel.</p></li>
+            <li><span class="when">2023 to 2024</span><strong>Account Assistant and Bookkeeper Analyst, KBM Chartered Accountants</strong><p>Management accounts, reconciliations and VAT reporting.</p></li>
+            <li><span class="when">2022 to 2023</span><strong>Senior Auditor and Tax Manager, Sunday Akemegoh &amp; Co, Lagos</strong><p>Audit engagements, financial reviews and tax compliance.</p></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Writing and speaking</h3>
+          <ul class="plain">
+            <li><a href="https://tribuneonlineng.com/africas-fintech-future-depends-on-more-than-innovation-why-data-financial-discipline-and-trust-matter/">Africa’s fintech future depends on more than innovation</a><span>Tribune Online, April 2026</span></li>
+            <li><a href="https://www.linkedin.com/posts/adegbeabraham_dataanalytics-fintech-financialmodelling-activity-7442979742162583553-kMbI">How I got a job: my post-10Alytics career story</a><span>Talk for 10Alytics, March 2026</span></li>
+            <li>Webinar for the Tax Club, Kwara State University<span>May 2026</span></li>
+            <li>Vice President, 10Alytics Alumni Community</li>
+          </ul>
+          <h3>Qualifications</h3>
+          <ul class="plain">
+            <li>BSc Accounting<span>Kwara State University, 2016 to 2019</span></li>
+            <li>National Diploma in Accountancy<span>Kwara State Polytechnic, 2012 to 2015</span></li>
+            <li>ICAN qualification<span>Institute of Chartered Accountants of Nigeria</span></li>
+            <li>ACCA, part-qualified</li>
+            <li>Xero Adviser, Xero Payroll and Sage Business Cloud Accounting certified</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact" aria-labelledby="contact-title">
+    <div class="wrap contact-grid">
+      <div>
+      <h2 id="contact-title">Have a tedious&nbsp;problem worth&nbsp;solving?</h2>
+      <p>I’d like to hear about finance, data and product work, or what you think of anything here.</p>
+      <p class="actions"><a class="button gold" href="mailto:adegbe.toluwani@gmail.com">adegbe.toluwani@gmail.com</a><a class="link" href="https://www.linkedin.com/in/adegbeabraham/">Find me on LinkedIn</a></p>
+      </div>
+      <img class="portrait" src="images/abraham.jpg" width="880" height="1100" loading="lazy" alt="Abraham Adegbe, smiling, in a navy jacket and light blue shirt">
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">© 2026 Abraham Adegbe</div></footer>
+<script src="script.js"></script>
+<script src="motion.js"></script>
+</body>
+</html>
